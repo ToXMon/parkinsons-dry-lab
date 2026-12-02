@@ -16,7 +16,10 @@
     "studies/04-esmfold2-folding/esmfold2-review.md": "503bedfbb60ead49f3148a853d5108572d09a9c4a30b942da6a5a80a94f42395",
     "studies/05-starling-ensemble/biomni-receipts.md": "603ca5d73af02c6ff612f44c8a1a962b8c94e20bc45ce5da3ff416f08731ea1e",
     "studies/05-starling-ensemble/biomni-replication-brief.txt": "8405035d84cb898cfb3757331e367fa462144391d188d08e3584d46991e0c430",
-    "studies/05-starling-ensemble/protocol-extract.md": "6b1993b4d8a009647df6968b30b8b714b5662639aa193040471a6b17cdccf47b"
+    "studies/05-starling-ensemble/protocol-extract.md": "6b1993b4d8a009647df6968b30b8b714b5662639aa193040471a6b17cdccf47b",
+    "studies/06-voice-classifier/protocol.md": "40641dc2d901c59c5ff4751d4958fcf8ce83e0a497b3c44ffb05529495e3ebbd",
+    "studies/06-voice-classifier/voice_study.py": "e15d2af5890e0accecf0bf90e6e644b81ea50ebd549f50a474c2e61841bafa63",
+    "studies/07-cellgemma-drd2-rerank/protocol.md": "cf912c8b9e318d105999364ccbccf2bae38d94b375473c6528770ec0fc081562"
   },
   "purpose": "Publication integrity lock: SHA-256 of every locked study file. Verified by tests/verify_manifests.py and CI.",
   "unlocked_by_design": [
