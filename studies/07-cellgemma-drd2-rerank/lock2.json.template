@@ -1,0 +1,12 @@
+{
+  "_comment": "LOCK-2 for study 07. Fill every field, copy to lock2.json, append the same values to protocol.md as LOCK-2, commit - all BEFORE any CellGemma output is viewed. The runner refuses to start without it.",
+  "decoder_dataset": "ONE OF: tahoe | l1000 | emeraldbay | sciplex (small-molecule ExpressionDecoders shipped in google/cellgemma-e4b). Pick the closest to the baseline cell type BEFORE viewing outputs.",
+  "baseline": {
+    "description": "human dopaminergic-neuron / substantia-nigra reference expression profile (dataset + accession)",
+    "source_url": "https://...",
+    "path": "absolute path to baseline.json inside the lease: {\"genes\": [...], \"expression\": [...]} (protein-coding genes, library-size normalized, log1p, per model card)",
+    "sha256": "sha256 of that file"
+  },
+  "gene_panel": ["DRD2-pathway and synaptic-dopamine homeostasis genes, fixed here before viewing outputs, e.g. DRD2, DRD3, SLC6A3, SLC18A2, TH, DDC, SLC30A3, KCNJ6, GNAL, ADCY5"],
+  "concentration_uM": "single concentration applied uniformly to every compound (CellGemma prompt requires one) - e.g. 1"
+}

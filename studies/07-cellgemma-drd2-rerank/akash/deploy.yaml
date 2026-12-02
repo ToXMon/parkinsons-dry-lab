@@ -1,0 +1,104 @@
+# Study 07 CellGemma lease - Akash SDL.
+# Base: awesome-akash/autoresearch (github.com/akash-network/awesome-akash).
+# Edits vs that template:
+#   - GPU models h100/a100 -> rtx3090/rtx4090 (+a100 fallback): CellGemma is
+#     8B params BF16 (~15.5GB weights) + 8192-token generations -> 24GB floor.
+#   - Repo clone -> ToXMon/parkinsons-dry-lab at a pinned commit; run is
+#     triggered manually over SSH so the single scoring pass stays deliberate.
+#   - Added HF_TOKEN (read-only, from vault) and HF_HOME on the persistent
+#     volume so the 15.5GB weights cache survives pod restarts.
+#   - Persistent storage 100Gi -> 80Gi; pricing ceiling 500 uact/block
+#     (~$0.30/hr; RTX 3090 market ~$0.16/hr as of 2026-12-02).
+# Deploy: akt deploy akash/deploy.yaml --bid-select cheapest --yes
+# Fill SSH_PUBKEY (executor's key), STUDY_COMMIT and MODEL_REVISION first.
+---
+version: "2.0"
+services:
+  cellgemma:
+    image: nvidia/cuda:12.6.2-devel-ubuntu22.04
+    expose:
+      - port: 22
+        as: 22
+        to:
+          - global: true
+    command:
+      - bash
+      - "-c"
+    args:
+      - >-
+        apt-get update &&
+        apt-get install -y git curl openssh-server python3-venv &&
+        mkdir -p /run/sshd /root/.ssh && chmod 700 /root/.ssh &&
+        if [ -n "$SSH_PUBKEY" ]; then
+          echo "$SSH_PUBKEY" >> /root/.ssh/authorized_keys;
+          chmod 600 /root/.ssh/authorized_keys;
+        fi &&
+        if [ ! -d "/workspace/venv" ]; then
+          python3 -m venv /workspace/venv &&
+          /workspace/venv/bin/pip install --quiet torch transformers accelerate
+            safetensors huggingface_hub numpy;
+        fi &&
+        if [ ! -d "/workspace/repo" ]; then
+          git clone "$STUDY_REPO" /workspace/repo &&
+          cd /workspace/repo && git checkout "$STUDY_COMMIT";
+        fi &&
+        echo "==> READY. SSH in and run the single scoring pass:" &&
+        echo "    cd /workspace/repo/studies/07-cellgemma-drd2-rerank &&" &&
+        echo "    /workspace/venv/bin/python cellgemma_rerank.py --revision $MODEL_REVISION --out /workspace/out" &&
+        /usr/sbin/sshd -D
+    env:
+      - "NVIDIA_VISIBLE_DEVICES=all"
+      - "SSH_PUBKEY="
+      - "HF_TOKEN="
+      - "HF_HOME=/workspace/hf-cache"
+      - "STUDY_REPO=https://github.com/ToXMon/parkinsons-dry-lab.git"
+      - "STUDY_COMMIT="
+      - "MODEL_REVISION="
+    params:
+      storage:
+        shm:
+          mount: /dev/shm
+        data:
+          mount: /workspace
+          readOnly: false
+
+profiles:
+  compute:
+    cellgemma:
+      resources:
+        cpu:
+          units: 8
+        memory:
+          size: 32Gi
+        storage:
+          - size: 30Gi
+          - name: data
+            size: 80Gi
+            attributes:
+              persistent: true
+              class: beta3
+          - name: shm
+            size: 8Gi
+            attributes:
+              class: ram
+              persistent: false
+        gpu:
+          units: 1
+          attributes:
+            vendor:
+              nvidia:
+                - model: rtx3090
+                - model: rtx4090
+                - model: a100
+  placement:
+    dcloud:
+      pricing:
+        cellgemma:
+          denom: uact
+          amount: 500
+
+deployment:
+  cellgemma:
+    dcloud:
+      profile: cellgemma
+      count: 1
