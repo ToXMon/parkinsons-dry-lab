@@ -1,10 +1,10 @@
 # ESMFold2 flags familial Parkinson's variant A30P as a 7.8-point folding-confidence drop from wild type, under a decision rule locked before prediction
 
-**Live:** no hosted app - this is a dry-lab study; the runnable proof is `tests/verify_manifests.py` plus the receipts below · **Code:** [study folder](../studies/06-esmfold2-folding/) · **Skills proven:** preregistered ML evaluation, protein language models (ESMFold2), decision rules fixed before results, adversarial review, SHA-256-locked reproducibility
+**Live:** no hosted app - this is a dry-lab study; the runnable proof is `tests/verify_manifests.py` plus the receipts below · **Code:** [study folder](../studies/04-esmfold2-folding/) · **Skills proven:** preregistered ML evaluation, protein language models (ESMFold2), decision rules fixed before results, adversarial review, SHA-256-locked reproducibility
 
 ## The story
 
-**Context.** One of seven studies in a one-night dry-lab campaign on the computational groundwork of Parkinson's drug discovery (my dad has Parkinson's). Alpha-synuclein (SNCA) is the protein that aggregates in Parkinson's disease; familial cases carry point mutations (A30P, E46K, H50Q, G51D, A53T). The question: does ESMFold2's folding confidence register any familial variant differently from wild type, judged by a rule fixed before any prediction ran?
+**Context.** One of five studies in a one-night dry-lab campaign on the computational groundwork of Parkinson's drug discovery (my dad has Parkinson's). Two companion studies on local-LLM optimization from the same night live in a [sister repo](https://github.com/ToXMon/local-llm-lab). Alpha-synuclein (SNCA) is the protein that aggregates in Parkinson's disease; familial cases carry point mutations (A30P, E46K, H50Q, G51D, A53T). The question: does ESMFold2's folding confidence register any familial variant differently from wild type, judged by a rule fixed before any prediction ran?
 
 **My role and constraints.** I designed and locked the protocol; AI research agents executed it on Qualia (quadrillion.ai) on a single NVIDIA L4. Budget cap 3 credits; actual cost 0.802 including a prospective idle reserve. No wet lab, one model, one stochastic prediction per sequence - so the preregistered bar had to be honest about what a single pass can claim, and say so in the output.
 
@@ -19,7 +19,7 @@
 
 ## The evidence
 
-- Locked protocol SHA-256 `a9d96e59b429e4295cbf68da80c33cce1b24030083c21cf0535d28d41120db6b`, inputs SHA-256 `ddb7aea2...`, recorded in [esmfold2-receipts.md](../studies/06-esmfold2-folding/esmfold2-receipts.md) with the full per-sequence table, controls, environment freeze and cost ledger
-- [Adversarial review](../studies/06-esmfold2-folding/esmfold2-review.md): every number reproduced independently
+- Locked protocol SHA-256 `a9d96e59b429e4295cbf68da80c33cce1b24030083c21cf0535d28d41120db6b`, inputs SHA-256 `ddb7aea2...`, recorded in [esmfold2-receipts.md](../studies/04-esmfold2-folding/esmfold2-receipts.md) with the full per-sequence table, controls, environment freeze and cost ledger
+- [Adversarial review](../studies/04-esmfold2-folding/esmfold2-review.md): every number reproduced independently
 - Model weights SHA-verified against pinned metadata (ESMFold2 revision `69869f7`); identical settings across all 8 sequences (seed 0, 100 sampling steps, one diffusion sample)
 - What I'd do next: repeat across seeds and on a second structure predictor. Only if the A30P shift survives both is it a finding rather than a flag.

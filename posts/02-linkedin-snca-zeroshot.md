@@ -1,4 +1,4 @@
-# Post 04 — The preregistered negative: ESM-2 vs 2,497 Parkinson's variants
+# Post 02 — The preregistered negative: ESM-2 vs 2,497 Parkinson's variants
 
 I wrote a test my model could fail before I scored anything, and the model failed it.
 

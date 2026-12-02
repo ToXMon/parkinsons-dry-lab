@@ -1,4 +1,4 @@
-# Post 07 — The control that bites back: STARLING ensembles pass the WT test, and the scramble tells on them
+# Post 04 — The control that bites back: STARLING ensembles pass the WT test, and the scramble tells on them
 
 Third and final study in the alpha-synuclein series, and the one where the control earns its keep.
 
