@@ -10,6 +10,6 @@ Then the screen: 2,566 dopamine-receptor ligands from ChEMBL (human DRD2 binding
 
 Controls told the story honestly: selegiline near the top (rank 32), carbidopa near the bottom (rank 2,393) - and the receipts flag which controls were in-sample, so nobody mistakes them for independent validation.
 
-What I take from this: preregistration isn't ceremony. It's the thing that stops you from shipping a fine-tune that lost and a screen that can't rank.
+What I take from this: preregistration is the thing that stopped me from shipping a fine-tune that lost and a screen that can't rank.
 
 Protocol, split hashes, receipts, and cost ledger: all in the repo.

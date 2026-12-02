@@ -10,7 +10,7 @@ Dev: base 44%, tuned 34%. Locked test: base 46%, tuned 22/50. Paired diff -2pp, 
 
 The rule said keep the base model unless dev gained 2+ points. So the adapter went in the trash, not the report.
 
-Frontier bar on the same frozen test: Claude Opus 5.5 at 96% (48/50, independently rescored). A 1.7B local model sits at 46%. The gap is the map.
+Frontier bar on the same frozen test: Claude Opus 5.5 at 96% (48/50, independently rescored). A 1.7B local model sits at 46%. Closing that 50-point gap is what the rest of this campaign is for.
 
 Honest limit: the family split is keyword-based and at least one task was mislabeled, so generalization claims stay modest.
 
