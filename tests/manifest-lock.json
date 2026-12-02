@@ -19,6 +19,10 @@
     "studies/05-starling-ensemble/protocol-extract.md": "6b1993b4d8a009647df6968b30b8b714b5662639aa193040471a6b17cdccf47b",
     "studies/06-voice-classifier/protocol.md": "40641dc2d901c59c5ff4751d4958fcf8ce83e0a497b3c44ffb05529495e3ebbd",
     "studies/06-voice-classifier/voice_study.py": "e15d2af5890e0accecf0bf90e6e644b81ea50ebd549f50a474c2e61841bafa63",
+    "studies/07-cellgemma-drd2-rerank/akash/deploy.yaml": "17e89a076805c36b994d78f9ac3b1d59db2cc4cc46a3db70178fdbbfd3f98caa",
+    "studies/07-cellgemma-drd2-rerank/cellgemma_rerank.py": "50068d0c9c39a11a369cae668ea8587c715ba7eabe4cd1d3c55d34436b1899c2",
+    "studies/07-cellgemma-drd2-rerank/lock2.json.template": "cabfff2ba6ea252dbdb999f93c6436f2318c9014eaa6a3de19c5dc8dd0f5a4e4",
+    "studies/07-cellgemma-drd2-rerank/locked-inputs.json": "62a32fd552aa8e71eb5fa0617a64c9f5880ec30527f93fcfe011f4f3c1d1416a",
     "studies/07-cellgemma-drd2-rerank/protocol.md": "cf912c8b9e318d105999364ccbccf2bae38d94b375473c6528770ec0fc081562"
   },
   "purpose": "Publication integrity lock: SHA-256 of every locked study file. Verified by tests/verify_manifests.py and CI.",
