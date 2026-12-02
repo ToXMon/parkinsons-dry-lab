@@ -1,0 +1,251 @@
+Format
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+{
+  "chembl_status": {
+    "activities": 24527044,
+    "chembl_db_version": "ChEMBL_37",
+    "chembl_release_date": "2026-05-01",
+    "compound_records": 3824604,
+    "disinct_compounds": 2921148,
+    "publications": 101100,
+    "status": "UP",
+    "targets": 18552
+  },
+  "counts": {
+    "activities_api": 4451,
+    "confidence9_assays_api": 1853,
+    "named_controls": 2,
+    "selected_activities": 3577,
+    "unique_candidate_molecules": 2559
+  },
+  "failures": [
+    "First retrieval failed after the first activity page: parser expected activity instead of ChEMBL response key activities; fixed before final retrieval."
+  ],
+  "files": [
+    {
+      "bytes": 16803,
+      "path": "bbb-screen/sources/chembl-target-CHEMBL217.json",
+      "retrieved_utc": "2026-12-02T05:23:08.553299+00:00",
+      "sha256": "a776f57c123398b048370f76c58dbab794dd60c74748c3a54bf78942d04033c7",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL217.json"
+    },
+    {
+      "bytes": 212,
+      "path": "bbb-screen/sources/chembl-status.json",
+      "retrieved_utc": "2026-12-02T05:23:10.338944+00:00",
+      "sha256": "29dc1fb09487a8d2962253a4d0d92c4ded0aa0d831effab42445d0c3483d4740",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/status.json"
+    },
+    {
+      "bytes": 1492923,
+      "path": "bbb-screen/sources/drd2-activities-page-00000.json",
+      "retrieved_utc": "2026-12-02T05:23:14.105320+00:00",
+      "sha256": "55564f4e9d199b108d09a5e2591b49fca39faeebea6e4ed13c9d905bcf540572",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/activity.json?target_chembl_id=CHEMBL217&standard_type=Ki&standard_relation=%3D&standard_units=nM&standard_value__lte=100&standard_value__gt=0&assay_type=B&order_by=activity_id&limit=1000&offset=0"
+    },
+    {
+      "bytes": 1485512,
+      "path": "bbb-screen/sources/drd2-activities-page-01000.json",
+      "retrieved_utc": "2026-12-02T05:23:19.513779+00:00",
+      "sha256": "bacd88496ac5f204500e72ac5356dbdf60b94447aee75717f7395fb24f059dca",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/activity.json?target_chembl_id=CHEMBL217&standard_type=Ki&standard_relation=%3D&standard_units=nM&standard_value__lte=100&standard_value__gt=0&assay_type=B&order_by=activity_id&limit=1000&offset=1000"
+    },
+    {
+      "bytes": 1618807,
+      "path": "bbb-screen/sources/drd2-activities-page-02000.json",
+      "retrieved_utc": "2026-12-02T05:23:25.121036+00:00",
+      "sha256": "609046706c7019974bfdda0376712e243717cc152f2995a182e18e7541935a94",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/activity.json?target_chembl_id=CHEMBL217&standard_type=Ki&standard_relation=%3D&standard_units=nM&standard_value__lte=100&standard_value__gt=0&assay_type=B&order_by=activity_id&limit=1000&offset=2000"
+    },
+    {
+      "bytes": 1729396,
+      "path": "bbb-screen/sources/drd2-activities-page-03000.json",
+      "retrieved_utc": "2026-12-02T05:23:30.449243+00:00",
+      "sha256": "4bf713c18ac1e80b51f9d8aee42ebd52f762fff199a60837e5f878cdd98eb9c3",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/activity.json?target_chembl_id=CHEMBL217&standard_type=Ki&standard_relation=%3D&standard_units=nM&standard_value__lte=100&standard_value__gt=0&assay_type=B&order_by=activity_id&limit=1000&offset=3000"
+    },
+    {
+      "bytes": 1372799,
+      "path": "bbb-screen/sources/drd2-activities-page-04000.json",
+      "retrieved_utc": "2026-12-02T05:23:33.884734+00:00",
+      "sha256": "67cf13cddfd8d30cd9584da9738000efd5adc5bcf33e0d9584755f12cdce62e4",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/activity.json?target_chembl_id=CHEMBL217&standard_type=Ki&standard_relation=%3D&standard_units=nM&standard_value__lte=100&standard_value__gt=0&assay_type=B&order_by=activity_id&limit=1000&offset=4000"
+    },
+    {
+      "bytes": 1004647,
+      "path": "bbb-screen/sources/drd2-confidence9-assays-page-00000.json",
+      "retrieved_utc": "2026-12-02T05:23:37.585480+00:00",
+      "sha256": "e673588e3f6eae0974759369418054590d8a9a81e27051b9b32d419dfa208ef6",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/assay.json?target_chembl_id=CHEMBL217&confidence_score=9&order_by=assay_chembl_id&limit=1000&offset=0"
+    },
+    {
+      "bytes": 972833,
+      "path": "bbb-screen/sources/drd2-confidence9-assays-page-01000.json",
+      "retrieved_utc": "2026-12-02T05:23:38.769311+00:00",
+      "sha256": "3452c4ca34f7f67af541e7e1872f9901e8bae5e8c8860053ee20af347cd7f4ca",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/assay.json?target_chembl_id=CHEMBL217&confidence_score=9&order_by=assay_chembl_id&limit=1000&offset=1000"
+    },
+    {
+      "bytes": 370101,
+      "derived": true,
+      "path": "bbb-screen/sources/drd2-candidates.csv",
+      "sha256": "2bd050095fb450fe7ad300f5d3c1a09420a2f24aac0c2ce3b3e614c07ba4c490"
+    },
+    {
+      "bytes": 504615,
+      "derived": true,
+      "path": "bbb-screen/sources/drd2-selected-activities.csv",
+      "sha256": "ccf5edf3f909eb49be5740bf4ccabe57350b7ae978c3a6f84fb90f31d2eb1935"
+    },
+    {
+      "bytes": 367826,
+      "path": "bbb-screen/sources/control-search-caffeine.json",
+      "retrieved_utc": "2026-12-02T05:23:39.521129+00:00",
+      "sha256": "53ef4bd85689b953c62e21801846eb401147727dd6d8a0f3aa6a406b5e5608d1",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=caffeine&limit=100"
+    },
+    {
+      "bytes": 13837,
+      "path": "bbb-screen/sources/control-search-atenolol.json",
+      "retrieved_utc": "2026-12-02T05:23:39.694082+00:00",
+      "sha256": "4967e804412c05c06aaaea302966c120c5436b61839ac879bd58e5bb2a724596",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=atenolol&limit=100"
+    },
+    {
+      "bytes": 153,
+      "derived": true,
+      "path": "bbb-screen/sources/bbb-named-controls.csv",
+      "sha256": "1a341c88141768efc862776f6d9c149e54135534f93c9ecb638e1748562f9cf6"
+    }
+  ],
+  "license": "ChEMBL: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/",
+  "license_source": "https://chembl.gitbook.io/chembl-interface-documentation/frequently-asked-questions/general-questions",
+  "retrieval_finished_utc": "2026-12-02T05:23:39.727898+00:00",
+  "retrieval_started_utc": "2026-12-02T05:23:08.029038+00:00"
+}
+
+
+Saved to file
