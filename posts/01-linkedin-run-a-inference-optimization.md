@@ -8,6 +8,6 @@ Baseline qualified first: 28.45 tok/s single-stream decode, 4,101 tok/s cold pre
 
 Then three levers: larger prefill chunks, N-gram speculation, cached FlashInfer. All three REJECTED by the skill's own rules. FlashInfer was the painful one: measurably faster prefill, retrieval clean, but it failed exact greedy-output equivalence. Lossless or nothing.
 
-Best part: the agents caught that greedy decoding isn't deterministic under prefix-cache state, audited the gate before trusting it, and documented the false-pass vector.
+The agents even caught that greedy decoding isn't deterministic under prefix-cache state, audited the gate before trusting it, and documented the false-pass vector.
 
 3.15 credits total. Zero accepted speedups, zero false ones either. The gates work.
