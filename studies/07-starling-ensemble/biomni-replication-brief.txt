@@ -1,0 +1,37 @@
+Run this preregistered conformational-ensemble study exactly as specified. It is a cross-platform replication of a protocol already SHA-256 locked on another platform (Qualia), where the run was blocked by a usage quota before any ensemble was generated. Do not change any parameter; if something is infeasible, stop and report rather than substituting.
+
+QUESTION: Can STARLING produce a wild-type human alpha-synuclein ensemble whose mean global size is consistent with published solution measurements, and do five familial substitutions shift predicted ensemble properties in a common direction?
+
+MODEL (pinned): official STARLING source, github idptools/starling at commit b1c853f810677ff7cf06077f7f5631fed75bc7a9. v2.0.0 checkpoints: VAE STARLING_v2.0.0_ViT_VAE_2025_10_14.ckpt expected SHA-256 f373190466250030507c00bdb2bcf7757461c675097621a13aa4a92188949ec5; DDPM STARLING_v2.0.0_ViT_DDPM_2025_10_14.ckpt expected SHA-256 d5642ad5ffce96c5c3f470e3314a8ab80d2d00387b148e2a23b769b9b942af41. Verify checkpoint bytes against these hashes before loading; if they do not match, STOP and report. Do not substitute models or weights.
+
+INPUT SEQUENCES (exact, in this order; one-based mutation checks against WT):
+>SNCA_WT
+MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+>A53T
+MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVTTVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+>A30P
+MDVFMKGLSKAKEGVVAAAEKTKQGVAEAPGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+>E46K
+MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKKGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+>G51D
+MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHDVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+>H50Q
+MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVQGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+>SNCA_scrambled
+NAEVGAEKANTGPQYALVFTIMTDGYAGPVQALPTVAGVPAAEKEQEVKTETGGVVAGKGMVGKSAQVGQDAFGMKTMVEETGKEGEKEADEEDKGGVKKQVAGELVHVVLADEAATVSSVAISTYEYGKNAPDEEKVKK
+>lysozyme_C_mature
+KVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWVAWRNRCKGTDVQAWIRGCRL
+
+RUN SETTINGS (locked): each of the 8 sequences separately, 400 conformations, 30 denoising steps, DDIM sampler, 150 mM ionic strength, batch size 100, no constraint, no reweighting, remove_errors=False, return_structures=True, relax=False, no force compilation. Immediately before each sequence, seed Python, NumPy and PyTorch RNGs with 20261202 + i (i zero-based in the input order above; set CUDA seed too if GPU is used). CPU is fine if that is what you have; do not lower the conformer count. Save each sequence's 400 raw distance maps (Angstrom, compressed NPZ) and the weighted-MDS coordinates, with name, sequence, seed and model metadata. Do not generate pilot ensembles, filter conformers by observed Rg, or reroll.
+
+PRIMARY DECISION (evaluate exactly once, only after WT output validates): WT mean Rg = unweighted arithmetic mean of the 400 per-conformer C-alpha-map Rg values, where for map D of L residues Rg = sqrt(sum_ij D_ij^2 / (2 L^2)) over all ordered pairs including the diagonal, float64. SUCCESS = inclusive unrounded interval 30.0 <= mean Rg <= 45.0 Angstrom (heuristic plausibility band motivated by Araki et al. Sci Rep 6:30473 (2016), SEC-SAXS 35.9 +/- 1.4 A, and Nath et al. Biophys J 103:1940-1949 (2012), smFRET-constrained 33 +/- 3 A). If outside, report the signed mean and declare failure without changing the criterion. Also report sqrt(mean(Rg^2)) separately; never substitute it for the arithmetic-mean decision.
+
+VALIDATION before any analysis: each saved map array is (400, L, L), finite, symmetric, nonnegative; coordinates (400, L, 3) finite. Report max map symmetry error, diagonal error, and coordinate-vs-map pairwise RMS residual. If validity fails for a sequence, preserve raw output, declare that sequence invalid, do not silently discard conformers, and stop rather than computing secondaries from incomplete outputs.
+
+SECONDARY (descriptive only): per sequence: mean Rg, population SD, RMS Rg, mean terminal distance D[0,L-1], and mean relative shape anisotropy kappa^2 = ((l1-l2)^2+(l2-l3)^2+(l3-l1)^2)/(2(l1+l2+l3)^2) from each conformer gyration tensor eigenvalues l1,l2,l3. Variant-minus-WT signed deltas for Rg and terminal distance; a common direction is claimed only if all five signed deltas share one sign. 95% percentile bootstrap intervals (10,000 resamples of conformers, NumPy default_rng(20261203 + i), i in input order) for every mean and delta. No significance, multiple-testing, or clinical claims.
+
+CONTROLS: lysozyme passes only if map-based mean Rg <= 20.0 A AND population SD <= 3.0 A (inclusive, unrounded) - an out-of-domain stress test since STARLING targets disordered chains; a failure is reported explicitly and does not change the WT primary. Report the scramble descriptively (not as a null distribution).
+
+RECEIPTS: write a receipts document with: checkpoint SHA-256 verification results, source commit, package freeze, hardware, per-sequence seeds, input/output SHA-256s, the primary computation and decision, control values, all secondary metrics with bootstrap intervals, wall time per phase, and these explicit limitations: STARLING is trained on coarse-grained Mpipi-GG simulated ensembles (not physical measurement); outputs are C-alpha distance maps without full atomistic secondary structure or kinetics; the README itself uses canonical SNCA as an example so this is not a blind target; 400 conformers from one model and seed establishes nothing about in-vivo variant effects, toxicity, or patient risk; the 30-45 A band is heuristic, not a calibrated equivalence test.
+
+End with a plain-English summary stating whether the preregistered criterion held, the WT mean Rg value, control outcomes, and the five variant deltas with signs.

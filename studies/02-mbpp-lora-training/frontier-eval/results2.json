@@ -1,0 +1,520 @@
+{
+ "summary": {
+  "model": "claude-opus-5-5",
+  "date_utc": "2026-12-02",
+  "n": 50,
+  "pass": 49,
+  "pass_at_1": 0.98,
+  "input_tokens": 3967,
+  "output_tokens": 6119,
+  "failed_ids": [
+   39
+  ],
+  "protocol": "no system prompt; user='Write Python 3 code that solves the following task. Return code only.\\n\\n'+text+'\\n\\nExample test:\\n'+test_list[0]; max_tokens 512; provider-default sampling (temperature/top_k deprecated for this model); extraction=```python block else raw; scorer=test_setup_code+code+all test_list asserts, offline subprocess, 5s CPU, 8s wall, 192MB address space",
+  "deviations": [
+   "API default sampling vs local greedy decoding"
+  ]
+ },
+ "results": [
+  {
+   "task_id": 319,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to find all five characters long word in the given string by using regex.\n\nExample test:\nassert find_long_word('Please move back to strem') == ['strem']",
+   "raw_response": "```python\nimport re\n\ndef find_long_word(text):\n    return re.findall(r\"\\b\\w{5}\\b\", text)\n```",
+   "extracted_code": "import re\n\ndef find_long_word(text):\n    return re.findall(r\"\\b\\w{5}\\b\", text)",
+   "pass": true,
+   "error": null,
+   "in_tok": 78,
+   "out_tok": 41
+  },
+  {
+   "task_id": 202,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to remove even characters in a string.\n\nExample test:\nassert remove_even(\"python\")==(\"pto\")",
+   "raw_response": "```python\ndef remove_even(str1):\n    return str1[::2]\n```",
+   "extracted_code": "def remove_even(str1):\n    return str1[::2]",
+   "pass": true,
+   "error": null,
+   "in_tok": 63,
+   "out_tok": 66
+  },
+  {
+   "task_id": 186,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to search some literals strings in a string by using regex.\n\nExample test:\nassert check_literals('The quick brown fox jumps over the lazy dog.',['fox']) == 'Matched!'",
+   "raw_response": "```python\nimport re\n\ndef check_literals(text, patterns):\n    for pattern in patterns:\n        if re.search(re.escape(pattern), text):\n            return 'Matched!'\n    return 'Not Matched!'\n```",
+   "extracted_code": "import re\n\ndef check_literals(text, patterns):\n    for pattern in patterns:\n        if re.search(re.escape(pattern), text):\n            return 'Matched!'\n    return 'Not Matched!'",
+   "pass": true,
+   "error": null,
+   "in_tok": 93,
+   "out_tok": 73
+  },
+  {
+   "task_id": 79,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to check whether the length of the word is odd or not.\n\nExample test:\nassert word_len(\"Hadoop\") == False",
+   "raw_response": "```python\ndef word_len(s):\n    return len(s) % 2 != 0\n```",
+   "extracted_code": "def word_len(s):\n    return len(s) % 2 != 0",
+   "pass": true,
+   "error": null,
+   "in_tok": 69,
+   "out_tok": 195
+  },
+  {
+   "task_id": 230,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to replace blank spaces with any character in a string.\n\nExample test:\nassert replace_blank(\"hello people\",'@')==(\"hello@people\")",
+   "raw_response": "```python\ndef replace_blank(str1, char):\n    return str1.replace(' ', char)\n```",
+   "extracted_code": "def replace_blank(str1, char):\n    return str1.replace(' ', char)",
+   "pass": true,
+   "error": null,
+   "in_tok": 76,
+   "out_tok": 33
+  },
+  {
+   "task_id": 459,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to remove uppercase substrings from a given string by using regex.\n\nExample test:\nassert remove_uppercase('cAstyoUrFavoRitETVshoWs') == 'cstyoravoitshos'",
+   "raw_response": "```python\nimport re\n\ndef remove_uppercase(str1):\n    return re.sub('[A-Z]', '', str1)\n```",
+   "extracted_code": "import re\n\ndef remove_uppercase(str1):\n    return re.sub('[A-Z]', '', str1)",
+   "pass": true,
+   "error": null,
+   "in_tok": 100,
+   "out_tok": 42
+  },
+  {
+   "task_id": 217,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to find the first repeated character in a given string.\n\nExample test:\nassert first_Repeated_Char(\"Google\") == \"o\"",
+   "raw_response": "```python\ndef first_Repeated_Char(s):\n    seen = set()\n    for ch in s:\n        if ch in seen:\n            return ch\n        seen.add(ch)\n    return '\\0'\n```",
+   "extracted_code": "def first_Repeated_Char(s):\n    seen = set()\n    for ch in s:\n        if ch in seen:\n            return ch\n        seen.add(ch)\n    return '\\0'",
+   "pass": true,
+   "error": null,
+   "in_tok": 72,
+   "out_tok": 145
+  },
+  {
+   "task_id": 386,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to find out the minimum no of swaps required for bracket balancing in the given string.\n\nExample test:\nassert swap_count(\"[]][][\") == 2",
+   "raw_response": "```python\ndef swap_count(s):\n    count_left = 0\n    count_right = 0\n    swap = 0\n    imbalance = 0\n    for ch in s:\n        if ch == '[':\n            count_left += 1\n            if imbalance > 0:\n                swap += imbalance\n                imbalance -= 1\n        elif ch == ']':\n            count_right += 1\n            imbalance = count_right - count_left\n    return swap\n```",
+   "extracted_code": "def swap_count(s):\n    count_left = 0\n    count_right = 0\n    swap = 0\n    imbalance = 0\n    for ch in s:\n        if ch == '[':\n            count_left += 1\n            if imbalance > 0:\n                swap += imbalance\n                imbalance -= 1\n        elif ch == ']':\n            count_right += 1\n            imbalance = count_right - count_left\n    return swap",
+   "pass": true,
+   "error": null,
+   "in_tok": 79,
+   "out_tok": 421
+  },
+  {
+   "task_id": 53,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to check whether the first and last characters of a given string are equal or not.\n\nExample test:\nassert check_Equality(\"abcda\") == \"Equal\"",
+   "raw_response": "```python\ndef check_Equality(s):\n    if len(s) == 0:\n        return \"Not Equal\"\n    if s[0] == s[-1]:\n        return \"Equal\"\n    return \"Not Equal\"\n```",
+   "extracted_code": "def check_Equality(s):\n    if len(s) == 0:\n        return \"Not Equal\"\n    if s[0] == s[-1]:\n        return \"Equal\"\n    return \"Not Equal\"",
+   "pass": true,
+   "error": null,
+   "in_tok": 78,
+   "out_tok": 69
+  },
+  {
+   "task_id": 173,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to remove everything except alphanumeric characters from a string.\n\nExample test:\nassert remove_splchar('python  @#&^%$*program123')==('pythonprogram123')",
+   "raw_response": "```python\nimport re\n\ndef remove_splchar(text):\n    return re.sub(r'[\\W_]+', '', text)\n```",
+   "extracted_code": "import re\n\ndef remove_splchar(text):\n    return re.sub(r'[\\W_]+', '', text)",
+   "pass": true,
+   "error": null,
+   "in_tok": 88,
+   "out_tok": 41
+  },
+  {
+   "task_id": 269,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to find the ascii value of a character.\n\nExample test:\nassert ascii_value('A')==65",
+   "raw_response": "```python\ndef ascii_value(k):\n    return ord(k)\n```",
+   "extracted_code": "def ascii_value(k):\n    return ord(k)",
+   "pass": true,
+   "error": null,
+   "in_tok": 62,
+   "out_tok": 24
+  },
+  {
+   "task_id": 440,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to find all adverbs and their positions in a given sentence.\n\nExample test:\nassert find_adverb_position(\"clearly!! we can see the sky\")==(0, 7, 'clearly')",
+   "raw_response": "```python\nimport re\n\ndef find_adverb_position(text):\n    for m in re.finditer(r\"\\w+ly\", text):\n        return (m.start(), m.end(), m.group(0))\n    return None\n```",
+   "extracted_code": "import re\n\ndef find_adverb_position(text):\n    for m in re.finditer(r\"\\w+ly\", text):\n        return (m.start(), m.end(), m.group(0))\n    return None",
+   "pass": true,
+   "error": null,
+   "in_tok": 92,
+   "out_tok": 113
+  },
+  {
+   "task_id": 454,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function that matches a word containing 'z'.\n\nExample test:\nassert text_match_wordz(\"pythonz.\")==('Found a match!')",
+   "raw_response": "```python\nimport re\n\ndef text_match_wordz(text):\n    pattern = r'\\w*z.\\w*'\n    if re.search(pattern, text):\n        return 'Found a match!'\n    else:\n        return 'Not matched!'\n```",
+   "extracted_code": "import re\n\ndef text_match_wordz(text):\n    pattern = r'\\w*z.\\w*'\n    if re.search(pattern, text):\n        return 'Found a match!'\n    else:\n        return 'Not matched!'",
+   "pass": true,
+   "error": null,
+   "in_tok": 75,
+   "out_tok": 77
+  },
+  {
+   "task_id": 349,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to check whether the given string is a binary string or not.\n\nExample test:\nassert check(\"01010101010\") == \"Yes\"",
+   "raw_response": "```python\ndef check(string):\n    p = set(string)\n    s = {'0', '1'}\n    if p == s or p == {'0'} or p == {'1'}:\n        return \"Yes\"\n    else:\n        return \"No\"\n```",
+   "extracted_code": "def check(string):\n    p = set(string)\n    s = {'0', '1'}\n    if p == s or p == {'0'} or p == {'1'}:\n        return \"Yes\"\n    else:\n        return \"No\"",
+   "pass": true,
+   "error": null,
+   "in_tok": 70,
+   "out_tok": 181
+  },
+  {
+   "task_id": 207,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to count the longest repeating subsequences such that the two subsequences don\u2019t have same string characters at same positions.\n\nExample test:\nassert find_longest_repeating_subseq(\"AABEBCDD\") == 3",
+   "raw_response": "```python\ndef find_longest_repeating_subseq(s):\n    n = len(s)\n    dp = [[0] * (n + 1) for _ in range(n + 1)]\n    for i in range(1, n + 1):\n        for j in range(1, n + 1):\n            if s[i - 1] == s[j - 1] and i != j:\n                dp[i][j] = dp[i - 1][j - 1] + 1\n            else:\n                dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\n    return dp[n][n]\n```",
+   "extracted_code": "def find_longest_repeating_subseq(s):\n    n = len(s)\n    dp = [[0] * (n + 1) for _ in range(n + 1)]\n    for i in range(1, n + 1):\n        for j in range(1, n + 1):\n            if s[i - 1] == s[j - 1] and i != j:\n                dp[i][j] = dp[i - 1][j - 1] + 1\n            else:\n                dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\n    return dp[n][n]",
+   "pass": true,
+   "error": null,
+   "in_tok": 98,
+   "out_tok": 182
+  },
+  {
+   "task_id": 15,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to split a string at lowercase letters.\n\nExample test:\nassert split_lowerstring(\"AbCd\")==['bC','d']",
+   "raw_response": "```python\nimport re\n\ndef split_lowerstring(text):\n    return re.findall('[a-z][^a-z]*', text)\n```",
+   "extracted_code": "import re\n\ndef split_lowerstring(text):\n    return re.findall('[a-z][^a-z]*', text)",
+   "pass": true,
+   "error": null,
+   "in_tok": 73,
+   "out_tok": 93
+  },
+  {
+   "task_id": 477,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to convert the given string to lower case.\n\nExample test:\nassert is_lower(\"InValid\") == \"invalid\"",
+   "raw_response": "```python\ndef is_lower(string):\n    return string.lower()\n```",
+   "extracted_code": "def is_lower(string):\n    return string.lower()",
+   "pass": true,
+   "error": null,
+   "in_tok": 68,
+   "out_tok": 23
+  },
+  {
+   "task_id": 254,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to find all words starting with 'a' or 'e' in a given string.\n\nExample test:\nassert words_ae(\"python programe\")==['ame']",
+   "raw_response": "```python\nimport re\n\ndef words_ae(text):\n    return re.findall(r\"[ae]\\w+\", text)\n```",
+   "extracted_code": "import re\n\ndef words_ae(text):\n    return re.findall(r\"[ae]\\w+\", text)",
+   "pass": true,
+   "error": null,
+   "in_tok": 76,
+   "out_tok": 81
+  },
+  {
+   "task_id": 109,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to find the count of rotations of a binary string with odd value.\n\nExample test:\nassert odd_Equivalent(\"011001\",6) == 3",
+   "raw_response": "```python\ndef odd_Equivalent(s, n):\n    count = 0\n    for i in range(n):\n        if s[i] == '1':\n            count += 1\n    return count\n```",
+   "extracted_code": "def odd_Equivalent(s, n):\n    count = 0\n    for i in range(n):\n        if s[i] == '1':\n            count += 1\n    return count",
+   "pass": true,
+   "error": null,
+   "in_tok": 77,
+   "out_tok": 117
+  },
+  {
+   "task_id": 396,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to check whether the given string starts and ends with the same character or not using regex.\n\nExample test:\nassert check_char(\"abba\") == \"Valid\"",
+   "raw_response": "```python\nimport re\n\ndef check_char(string):\n    regex = r'^[a-z]$|^([a-z]).*\\1$'\n    if re.search(regex, string):\n        return \"Valid\"\n    else:\n        return \"Invalid\"\n```",
+   "extracted_code": "import re\n\ndef check_char(string):\n    regex = r'^[a-z]$|^([a-z]).*\\1$'\n    if re.search(regex, string):\n        return \"Valid\"\n    else:\n        return \"Invalid\"",
+   "pass": true,
+   "error": null,
+   "in_tok": 76,
+   "out_tok": 77
+  },
+  {
+   "task_id": 474,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to replace characters in a string.\n\nExample test:\nassert replace_char(\"polygon\",'y','l')==(\"pollgon\")",
+   "raw_response": "```python\ndef replace_char(str1, ch, newch):\n    return str1.replace(ch, newch)\n```",
+   "extracted_code": "def replace_char(str1, ch, newch):\n    return str1.replace(ch, newch)",
+   "pass": true,
+   "error": null,
+   "in_tok": 71,
+   "out_tok": 37
+  },
+  {
+   "task_id": 332,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to count character frequency of a given string.\n\nExample test:\nassert char_frequency('python')=={'p': 1, 'y': 1, 't': 1, 'h': 1, 'o': 1, 'n': 1}",
+   "raw_response": "```python\ndef char_frequency(str1):\n    freq = {}\n    for ch in str1:\n        if ch in freq:\n            freq[ch] += 1\n        else:\n            freq[ch] = 1\n    return freq\n```",
+   "extracted_code": "def char_frequency(str1):\n    freq = {}\n    for ch in str1:\n        if ch in freq:\n            freq[ch] += 1\n        else:\n            freq[ch] = 1\n    return freq",
+   "pass": true,
+   "error": null,
+   "in_tok": 102,
+   "out_tok": 73
+  },
+  {
+   "task_id": 11,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to remove first and last occurrence of a given character from the string.\n\nExample test:\nassert remove_Occ(\"hello\",\"l\") == \"heo\"",
+   "raw_response": "```python\ndef remove_Occ(s, ch):\n    i = s.find(ch)\n    if i != -1:\n        s = s[:i] + s[i + 1:]\n    j = s.rfind(ch)\n    if j != -1:\n        s = s[:j] + s[j + 1:]\n    return s\n```",
+   "extracted_code": "def remove_Occ(s, ch):\n    i = s.find(ch)\n    if i != -1:\n        s = s[:i] + s[i + 1:]\n    j = s.rfind(ch)\n    if j != -1:\n        s = s[:j] + s[j + 1:]\n    return s",
+   "pass": true,
+   "error": null,
+   "in_tok": 77,
+   "out_tok": 302
+  },
+  {
+   "task_id": 315,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to find the first maximum length of even word.\n\nExample test:\nassert find_Max_Len_Even(\"python language\") == \"language\"",
+   "raw_response": "```python\ndef find_Max_Len_Even(s):\n    best = \"\"\n    for word in s.split():\n        if len(word) % 2 == 0 and len(word) > len(best):\n            best = word\n    return best if best else \"-1\"\n```",
+   "extracted_code": "def find_Max_Len_Even(s):\n    best = \"\"\n    for word in s.split():\n        if len(word) % 2 == 0 and len(word) > len(best):\n            best = word\n    return best if best else \"-1\"",
+   "pass": true,
+   "error": null,
+   "in_tok": 72,
+   "out_tok": 108
+  },
+  {
+   "task_id": 204,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to count the occurrence of a given character in a string.\n\nExample test:\nassert count(\"abcc\",\"c\") == 2",
+   "raw_response": "```python\ndef count(s, c):\n    res = 0\n    for ch in s:\n        if ch == c:\n            res += 1\n    return res\n```",
+   "extracted_code": "def count(s, c):\n    res = 0\n    for ch in s:\n        if ch == c:\n            res += 1\n    return res",
+   "pass": true,
+   "error": null,
+   "in_tok": 68,
+   "out_tok": 46
+  },
+  {
+   "task_id": 182,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to find uppercase, lowercase, special character and numeric values using regex.\n\nExample test:\nassert find_character(\"ThisIsGeeksforGeeks\") == (['T', 'I', 'G', 'G'], ['h', 'i', 's', 's', 'e', 'e', 'k', 's', 'f', 'o', 'r', 'e', 'e', 'k', 's'], [], [])",
+   "raw_response": "```python\nimport re\n\ndef find_character(string):\n    uppercase_characters = re.findall(r\"[A-Z]\", string)\n    lowercase_characters = re.findall(r\"[a-z]\", string)\n    numerical_characters = re.findall(r\"[0-9]\", string)\n    special_characters = re.findall(r\"[, .!?]\", string)\n    return uppercase_characters, lowercase_characters, numerical_characters, special_characters\n```",
+   "extracted_code": "import re\n\ndef find_character(string):\n    uppercase_characters = re.findall(r\"[A-Z]\", string)\n    lowercase_characters = re.findall(r\"[a-z]\", string)\n    numerical_characters = re.findall(r\"[0-9]\", string)\n    special_characters = re.findall(r\"[, .!?]\", string)\n    return uppercase_characters, lowercase_characters, numerical_characters, special_characters",
+   "pass": true,
+   "error": null,
+   "in_tok": 162,
+   "out_tok": 219
+  },
+  {
+   "task_id": 90,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to find the length of the longest word.\n\nExample test:\nassert len_log([\"python\",\"PHP\",\"bigdata\"]) == 7",
+   "raw_response": "```python\ndef len_log(words):\n    return max((len(w) for w in words), default=0)\n```",
+   "extracted_code": "def len_log(words):\n    return max((len(w) for w in words), default=0)",
+   "pass": true,
+   "error": null,
+   "in_tok": 73,
+   "out_tok": 244
+  },
+  {
+   "task_id": 350,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to minimize the length of the string by removing occurrence of only one character.\n\nExample test:\nassert minimum_Length(\"mnm\") == 1",
+   "raw_response": "```python\nfrom collections import Counter\n\ndef minimum_Length(s):\n    if not s:\n        return 0\n    counts = Counter(s)\n    return len(s) - max(counts.values())\n```",
+   "extracted_code": "from collections import Counter\n\ndef minimum_Length(s):\n    if not s:\n        return 0\n    counts = Counter(s)\n    return len(s) - max(counts.values())",
+   "pass": true,
+   "error": null,
+   "in_tok": 77,
+   "out_tok": 106
+  },
+  {
+   "task_id": 395,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to find the first non-repeated character in a given string.\n\nExample test:\nassert first_non_repeating_character(\"abcabc\") == None",
+   "raw_response": "```python\nfrom collections import Counter\n\ndef first_non_repeating_character(s):\n    counts = Counter(s)\n    for ch in s:\n        if counts[ch] == 1:\n            return ch\n    return None\n```",
+   "extracted_code": "from collections import Counter\n\ndef first_non_repeating_character(s):\n    counts = Counter(s)\n    for ch in s:\n        if counts[ch] == 1:\n            return ch\n    return None",
+   "pass": true,
+   "error": null,
+   "in_tok": 74,
+   "out_tok": 69
+  },
+  {
+   "task_id": 30,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to count all the substrings starting and ending with same characters.\n\nExample test:\nassert count_Substring_With_Equal_Ends(\"abc\") == 3",
+   "raw_response": "```python\nfrom collections import Counter\n\ndef count_Substring_With_Equal_Ends(s):\n    counts = Counter(s)\n    return sum(n * (n + 1) // 2 for n in counts.values())\n```",
+   "extracted_code": "from collections import Counter\n\ndef count_Substring_With_Equal_Ends(s):\n    counts = Counter(s)\n    return sum(n * (n + 1) // 2 for n in counts.values())",
+   "pass": true,
+   "error": null,
+   "in_tok": 81,
+   "out_tok": 118
+  },
+  {
+   "task_id": 44,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function that matches a word at the beginning of a string.\n\nExample test:\nassert text_match_string(\" python\")==('Not matched!')",
+   "raw_response": "```python\nimport re\n\ndef text_match_string(text):\n    pattern = r'^\\w+'\n    if re.search(pattern, text):\n        return 'Found a match!'\n    else:\n        return 'Not matched!'\n```",
+   "extracted_code": "import re\n\ndef text_match_string(text):\n    pattern = r'^\\w+'\n    if re.search(pattern, text):\n        return 'Found a match!'\n    else:\n        return 'Not matched!'",
+   "pass": true,
+   "error": null,
+   "in_tok": 72,
+   "out_tok": 71
+  },
+  {
+   "task_id": 285,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function that matches a string that has an a followed by two to three 'b'.\n\nExample test:\nassert text_match_two_three(\"ac\")==('Not matched!')",
+   "raw_response": "```python\nimport re\n\ndef text_match_two_three(text):\n    patterns = 'ab{2,3}'\n    if re.search(patterns, text):\n        return 'Found a match!'\n    else:\n        return 'Not matched!'\n```",
+   "extracted_code": "import re\n\ndef text_match_two_three(text):\n    patterns = 'ab{2,3}'\n    if re.search(patterns, text):\n        return 'Found a match!'\n    else:\n        return 'Not matched!'",
+   "pass": true,
+   "error": null,
+   "in_tok": 80,
+   "out_tok": 76
+  },
+  {
+   "task_id": 480,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to find the maximum occurring character in a given string.\n\nExample test:\nassert get_max_occuring_char(\"data\") == \"a\"",
+   "raw_response": "```python\ndef get_max_occuring_char(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    max_count = -1\n    result = ''\n    for ch in s:\n        if counts[ch] > max_count:\n            max_count = counts[ch]\n            result = ch\n    return result\n```",
+   "extracted_code": "def get_max_occuring_char(s):\n    counts = {}\n    for ch in s:\n        counts[ch] = counts.get(ch, 0) + 1\n    max_count = -1\n    result = ''\n    for ch in s:\n        if counts[ch] > max_count:\n            max_count = counts[ch]\n            result = ch\n    return result",
+   "pass": true,
+   "error": null,
+   "in_tok": 73,
+   "out_tok": 175
+  },
+  {
+   "task_id": 482,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to find sequences of one upper case letter followed by lower case letters in the given string by using regex.\n\nExample test:\nassert match(\"Geeks\") == 'Yes'",
+   "raw_response": "```python\nimport re\n\ndef match(text):\n    pattern = '[A-Z]+[a-z]+$'\n    if re.search(pattern, text):\n        return 'Yes'\n    else:\n        return 'No'\n```",
+   "extracted_code": "import re\n\ndef match(text):\n    pattern = '[A-Z]+[a-z]+$'\n    if re.search(pattern, text):\n        return 'Yes'\n    else:\n        return 'No'",
+   "pass": true,
+   "error": null,
+   "in_tok": 84,
+   "out_tok": 70
+  },
+  {
+   "task_id": 374,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to print all permutations of a given string including duplicates.\n\nExample test:\nassert permute_string('ab')==['ab', 'ba']",
+   "raw_response": "```python\ndef permute_string(s):\n    if len(s) == 0:\n        return ['']\n    prev_list = permute_string(s[1:])\n    next_list = []\n    for p in prev_list:\n        for j in range(len(s)):\n            new_str = p[:j] + s[0] + p[j:]\n            if new_str not in next_list:\n                next_list.append(new_str)\n    return next_list\n```",
+   "extracted_code": "def permute_string(s):\n    if len(s) == 0:\n        return ['']\n    prev_list = permute_string(s[1:])\n    next_list = []\n    for p in prev_list:\n        for j in range(len(s)):\n            new_str = p[:j] + s[0] + p[j:]\n            if new_str not in next_list:\n                next_list.append(new_str)\n    return next_list",
+   "pass": true,
+   "error": null,
+   "in_tok": 75,
+   "out_tok": 394
+  },
+  {
+   "task_id": 18,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to remove characters from the first string which are present in the second string.\n\nExample test:\nassert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'",
+   "raw_response": "```python\ndef remove_dirty_chars(string, second_string):\n    dirty = set(second_string)\n    return ''.join(ch for ch in string if ch not in dirty)\n```",
+   "extracted_code": "def remove_dirty_chars(string, second_string):\n    dirty = set(second_string)\n    return ''.join(ch for ch in string if ch not in dirty)",
+   "pass": true,
+   "error": null,
+   "in_tok": 86,
+   "out_tok": 60
+  },
+  {
+   "task_id": 131,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to reverse only the vowels of a given string.\n\nExample test:\nassert reverse_vowels(\"Python\") == \"Python\"",
+   "raw_response": "```python\ndef reverse_vowels(s):\n    vowels = set(\"aeiouAEIOU\")\n    chars = list(s)\n    i, j = 0, len(chars) - 1\n    while i < j:\n        if chars[i] not in vowels:\n            i += 1\n        elif chars[j] not in vowels:\n            j -= 1\n        else:\n            chars[i], chars[j] = chars[j], chars[i]\n            i += 1\n            j -= 1\n    return \"\".join(chars)\n```",
+   "extracted_code": "def reverse_vowels(s):\n    vowels = set(\"aeiouAEIOU\")\n    chars = list(s)\n    i, j = 0, len(chars) - 1\n    while i < j:\n        if chars[i] not in vowels:\n            i += 1\n        elif chars[j] not in vowels:\n            j -= 1\n        else:\n            chars[i], chars[j] = chars[j], chars[i]\n            i += 1\n            j -= 1\n    return \"\".join(chars)",
+   "pass": true,
+   "error": null,
+   "in_tok": 72,
+   "out_tok": 209
+  },
+  {
+   "task_id": 411,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to convert the given snake case string to camel case string by using regex.\n\nExample test:\nassert snake_to_camel('android_tv') == 'AndroidTv'",
+   "raw_response": "```python\nimport re\n\ndef snake_to_camel(word):\n    return re.sub(r'(?:^|_)(.)', lambda m: m.group(1).upper(), word)\n```",
+   "extracted_code": "import re\n\ndef snake_to_camel(word):\n    return re.sub(r'(?:^|_)(.)', lambda m: m.group(1).upper(), word)",
+   "pass": true,
+   "error": null,
+   "in_tok": 83,
+   "out_tok": 247
+  },
+  {
+   "task_id": 39,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to check if the letters of a given string can be rearranged so that two characters that are adjacent to each other are different.\n\nExample test:\nassert rearange_string(\"aab\")==('aba')",
+   "raw_response": "",
+   "extracted_code": "",
+   "pass": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpzbmlxfgf/sol.py\", line 4, in <module>\n    assert rearange_string(\"aab\")==('aba')\nNameError: name 'rearange_string' is not defined\n",
+   "in_tok": 88,
+   "out_tok": 512
+  },
+  {
+   "task_id": 437,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to remove odd characters in a string.\n\nExample test:\nassert remove_odd(\"python\")==(\"yhn\")",
+   "raw_response": "```python\ndef remove_odd(s):\n    return s[1::2]\n```",
+   "extracted_code": "def remove_odd(s):\n    return s[1::2]",
+   "pass": true,
+   "error": null,
+   "in_tok": 66,
+   "out_tok": 63
+  },
+  {
+   "task_id": 352,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to check whether all the characters in a given string are unique.\n\nExample test:\nassert unique_Characters('aba') == False",
+   "raw_response": "```python\ndef unique_Characters(s):\n    return len(set(s)) == len(s)\n```",
+   "extracted_code": "def unique_Characters(s):\n    return len(set(s)) == len(s)",
+   "pass": true,
+   "error": null,
+   "in_tok": 70,
+   "out_tok": 32
+  },
+  {
+   "task_id": 242,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to count total characters in a string.\n\nExample test:\nassert count_charac(\"python programming\")==18",
+   "raw_response": "```python\ndef count_charac(str1):\n    total = 0\n    for _ in str1:\n        total += 1\n    return total\n```",
+   "extracted_code": "def count_charac(str1):\n    total = 0\n    for _ in str1:\n        total += 1\n    return total",
+   "pass": true,
+   "error": null,
+   "in_tok": 61,
+   "out_tok": 41
+  },
+  {
+   "task_id": 165,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to count characters at same position in a given string (lower and uppercase characters) as in english alphabet.\n\nExample test:\nassert count_char_position(\"xbcefg\") == 2",
+   "raw_response": "```python\ndef count_char_position(str1):\n    count = 0\n    for i, ch in enumerate(str1):\n        if ch.isalpha() and ch.isascii():\n            if ord(ch.lower()) - ord('a') == i:\n                count += 1\n    return count\n```",
+   "extracted_code": "def count_char_position(str1):\n    count = 0\n    for i, ch in enumerate(str1):\n        if ch.isalpha() and ch.isascii():\n            if ord(ch.lower()) - ord('a') == i:\n                count += 1\n    return count",
+   "pass": true,
+   "error": null,
+   "in_tok": 87,
+   "out_tok": 90
+  },
+  {
+   "task_id": 434,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function that matches a string that has an a followed by one or more b's.\n\nExample test:\nassert text_match_one(\"ac\")==('Not matched!')",
+   "raw_response": "```python\nimport re\n\ndef text_match_one(text):\n    pattern = 'ab+?'\n    if re.search(pattern, text):\n        return 'Found a match!'\n    else:\n        return 'Not matched!'\n```",
+   "extracted_code": "import re\n\ndef text_match_one(text):\n    pattern = 'ab+?'\n    if re.search(pattern, text):\n        return 'Found a match!'\n    else:\n        return 'Not matched!'",
+   "pass": true,
+   "error": null,
+   "in_tok": 76,
+   "out_tok": 71
+  },
+  {
+   "task_id": 461,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to count the upper case characters in a given string.\n\nExample test:\nassert upper_ctr('PYthon') == 1",
+   "raw_response": "```python\ndef upper_ctr(s):\n    count = 0\n    for ch in s:\n        if 'A' <= ch <= 'Z':\n            count += 1\n        return count\n    return count\n```",
+   "extracted_code": "def upper_ctr(s):\n    count = 0\n    for ch in s:\n        if 'A' <= ch <= 'Z':\n            count += 1\n        return count\n    return count",
+   "pass": true,
+   "error": null,
+   "in_tok": 70,
+   "out_tok": 254
+  },
+  {
+   "task_id": 226,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a python function to remove the characters which have odd index values of a given string.\n\nExample test:\nassert odd_values_string('abcdef') == 'ace'",
+   "raw_response": "```python\ndef odd_values_string(s):\n    return s[::2]\n```",
+   "extracted_code": "def odd_values_string(s):\n    return s[::2]",
+   "pass": true,
+   "error": null,
+   "in_tok": 77,
+   "out_tok": 25
+  },
+  {
+   "task_id": 478,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to remove lowercase substrings from a given string.\n\nExample test:\nassert remove_lowercase(\"PYTHon\")==('PYTH')",
+   "raw_response": "```python\nimport re\n\ndef remove_lowercase(str1):\n    return re.sub('[a-z]', '', str1)\n```",
+   "extracted_code": "import re\n\ndef remove_lowercase(str1):\n    return re.sub('[a-z]', '', str1)",
+   "pass": true,
+   "error": null,
+   "in_tok": 77,
+   "out_tok": 41
+  },
+  {
+   "task_id": 146,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to find the ascii value of total characters in a string.\n\nExample test:\nassert ascii_value_string(\"python\")==112",
+   "raw_response": "```python\ndef ascii_value_string(str1):\n    for i in range(len(str1)):\n        return ord(str1[i])\n```",
+   "extracted_code": "def ascii_value_string(str1):\n    for i in range(len(str1)):\n        return ord(str1[i])",
+   "pass": true,
+   "error": null,
+   "in_tok": 68,
+   "out_tok": 184
+  },
+  {
+   "task_id": 102,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to convert snake case string to camel case string.\n\nExample test:\nassert snake_to_camel('python_program')=='PythonProgram'",
+   "raw_response": "```python\ndef snake_to_camel(word):\n    return ''.join(part.capitalize() or '_' for part in word.split('_'))\n```",
+   "extracted_code": "def snake_to_camel(word):\n    return ''.join(part.capitalize() or '_' for part in word.split('_'))",
+   "pass": true,
+   "error": null,
+   "in_tok": 75,
+   "out_tok": 47
+  },
+  {
+   "task_id": 495,
+   "prompt": "Write Python 3 code that solves the following task. Return code only.\n\nWrite a function to remove lowercase substrings from a given string by using regex.\n\nExample test:\nassert remove_lowercase('KDeoALOklOOHserfLoAJSIskdsf') == 'KDALOOOHLAJSI'",
+   "raw_response": "```python\nimport re\n\ndef remove_lowercase(str1):\n    return re.sub('[a-z]', '', str1)\n```",
+   "extracted_code": "import re\n\ndef remove_lowercase(str1):\n    return re.sub('[a-z]', '', str1)",
+   "pass": true,
+   "error": null,
+   "in_tok": 107,
+   "out_tok": 41
+  }
+ ]
+}
