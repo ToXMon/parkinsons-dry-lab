@@ -24,6 +24,8 @@ Parkinson's biology work.
 | [03](studies/03-boltz2-affinity/) | Boltz-2 DRD2 affinity screen (40 ligands, preregistered) | CLOSED INCONCLUSIVE - infrastructure, not science: two GPU allocations died to approval-prompt timeouts; zero predictions exist | Protocol + cohort remain SHA-locked for a future retry; 0.968 cr on attempts |
 | [04](studies/04-esmfold2-folding/) | ESMFold2 folding confidence: WT vs 5 familial SNCA variants | UNEXPECTED PREREGISTERED POSITIVE: A30P mean pLDDT 7.82 points BELOW WT, past the locked 5-point rule; both controls passed | Adversarial review: every number reproduces; publishable as "locally registered unexpected positive, honestly reported"; 0.802 cr - [case study](case-studies/esmfold2-a30p.md) |
 | [05](studies/05-starling-ensemble/) | STARLING conformational ensembles (8 sequences, 400 conformers) | PRIMARY SUCCESS on Biomni: WT mean Rg 37.98 A inside the locked 30-45 A band; all 5 variants shift Rg down (descriptive); scramble ~= WT exposes the weak evidence; lysozyme fails OOD control as expected | Qualia run killed by monthly usage quota, zero forward passes; identical locked protocol completed verbatim on Biomni (cross-platform completion) |
+| [06](studies/06-voice-classifier/) | Preregistered Parkinson's voice classifier (UCI benchmark, 195 samples) | PROTOCOL LOCKED - run pending | Decision rule fixed pre-fit (challenger kept only at >= +0.03 AUC); holdout SHA-locked; CPU-only, zero credits |
+| [07](studies/07-cellgemma-drd2-rerank/) | CellGemma (DeepMind, released Dec 1 2026) re-rank of study 01's saturated DRD2 tie | PROTOCOL LOCKED - staged, awaiting model access | Validation gate preregistered: 2 of 3 known agonists must rank top-half or no ordering is published |
 
 ## Layout
 
