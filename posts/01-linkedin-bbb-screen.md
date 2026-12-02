@@ -1,4 +1,4 @@
-# Post 3 - Experiment C: BBB penetration model fight + dopamine ligand screen (honest negative + saturation catch)
+# Post 1 - BBB penetration model fight + dopamine ligand screen (honest negative + saturation catch)
 
 I preregistered a blood-brain-barrier model fight on @quadrillionlabs' Qualia and the fancy model lost.
 

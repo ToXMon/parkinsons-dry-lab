@@ -1,4 +1,4 @@
-# Post 06 — The preregistered expectation failed, and that was the finding: ESMFold2 separates A30P alpha-synuclein
+# Post 03 — The preregistered expectation failed, and that was the finding: ESMFold2 separates A30P alpha-synuclein
 
 Last post I reported a model failing my preregistered test. This one passed its test in the direction I didn't expect, and the decision rule I locked before running it says that's a positive.
 

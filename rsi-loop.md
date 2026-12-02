@@ -1,6 +1,6 @@
 # Recursive self-improvement loop — Parkinson's dry-lab campaign
 
-How each experiment's findings change the design of the next one. Grounding: Stanford CS329Z (Reflexion, GEPA, Darwin-Godel Machine: error-driven iteration with explicit evaluation) and Ed Donner's UnderCover/FDE methods (cost hillclimbing, Pareto scoreboards). The loop here: every study ends with (a) locked receipts, (b) an adversarial second-agent review, (c) a documented design change to the next study.
+How each experiment's findings change the design of the next one. Runs A and B (the two local-LLM optimization studies that opened the night) now live with their receipts in the sister repo [local-llm-lab](https://github.com/ToXMon/local-llm-lab); their loop lessons are kept here because they shaped the Parkinson's studies that followed. Grounding: Stanford CS329Z (Reflexion, GEPA, Darwin-Godel Machine: error-driven iteration with explicit evaluation) and Ed Donner's UnderCover/FDE methods (cost hillclimbing, Pareto scoreboards). The loop here: every study ends with (a) locked receipts, (b) an adversarial second-agent review, (c) a documented design change to the next study.
 
 ## Loop iterations so far
 
@@ -16,13 +16,13 @@ How each experiment's findings change the design of the next one. Grounding: Sta
 
 | Study | Credits (est.) | Preregistered | Adversarially reviewed | Headline | Post |
 |---|---|---|---|---|---|
-| A inference opt | 3.15 | baseline protocol | n/a | 28.45 tok/s retained, levers rejected | 01 |
-| B MBPP LoRA | ~2 | yes | n/a | adapter discarded; frontier bar 96% | 02 |
-| C BBB screen | <1 | yes | yes (issues found, holds) | saturation; frozen model wins | 03 |
-| D SNCA zero-shot | 0.10 | yes (SHA-locked) | running | rho=-0.128 honest negative | 04 |
-| E Boltz-2 DRD2 affinity | 0.968 | yes (SHA-locked) | n/a (no results to audit) | CLOSED inconclusive (infra) | none (maybe a postmortem note) |
-| F ESMFold2 folding | 0.802 | yes (SHA-locked) | launched | A30P -7.82 pLDDT unexpected positive | 06 |
-| G alpha-syn ensembles (STARLING) | Qualia ~1.2 setup (0 forward passes) + Biomni CPU | yes (SHA-locked, verbatim on both platforms) | pending | WT Rg 37.979 Å SUCCESS; all 5 variants shift Rg down (descriptive); scramble ≈ WT exposes weak evidence; lysozyme fails OOD control as expected | 07 |
+| A inference opt (local-llm-lab) | 3.15 | baseline protocol | n/a | 28.45 tok/s retained, levers rejected | local-llm-lab post 01 |
+| B MBPP LoRA (local-llm-lab) | ~2 | yes | n/a | adapter discarded; frontier bar 96% | local-llm-lab post 02 |
+| C BBB screen | <1 | yes | yes (issues found, holds) | saturation; frozen model wins | 01 |
+| D SNCA zero-shot | 0.10 | yes (SHA-locked) | done - every number reproduces; Biomni replication to the digit | rho=-0.128 honest negative | 02 |
+| E Boltz-2 DRD2 affinity | 0.968 | yes (SHA-locked) | n/a (no results to audit) | CLOSED inconclusive (infra) | none |
+| F ESMFold2 folding | 0.802 | yes (SHA-locked) | done - every number reproduces | A30P -7.82 pLDDT unexpected positive | 03 |
+| G alpha-syn ensembles (STARLING) | Qualia ~1.2 setup (0 forward passes) + Biomni CPU | yes (SHA-locked, verbatim on both platforms) | n/a | WT Rg 37.979 Å SUCCESS; all 5 variants shift Rg down (descriptive); scramble ≈ WT exposes weak evidence; lysozyme fails OOD control as expected | 04 |
 
 8. **G (STARLING ensembles, on Biomni after Qualia's quota kill) → the three-leg story closes honestly.** Locked WT decision: SUCCESS (mean Rg 37.979 Å inside the 30-45 Å band, between SEC-SAXS 35.9±1.4 and smFRET 33±3). All five familial variants shift mean Rg DOWN (-0.51 to -1.17 Å; common direction descriptively, 4/5 bootstrap CIs include zero). But the scramble control matches WT dimensions (36.8 Å): STARLING gives generic polymer dimensions for any 140-aa sequence, so the WT pass is partly a generic-polymer result, and the variant shifts are small. Lysozyme failed its out-of-domain stress test as anticipated. Loop lesson: a passed primary can still be weak evidence; the scramble control is what exposes it. Next design rule: every ensemble study needs a scramble control read against the primary metric, not just reported descriptively.
 
