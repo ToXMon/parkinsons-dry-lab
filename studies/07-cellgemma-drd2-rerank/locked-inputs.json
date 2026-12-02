@@ -1,0 +1,143 @@
+{
+ "locked": "2026-12-02, study 07 protocol LOCK-1",
+ "source": "canonical SMILES from ChEMBL API by locked ChEMBL ID; control IDs resolved by exact pref_name match, free-base form (study 01 receipts rendering is lossy; ChEMBL ID is the lock)",
+ "compounds": [
+  {
+   "id": "CHEMBL53",
+   "name": "apomorphine",
+   "role": "positive",
+   "smiles": "CN1CCc2cccc3c2[C@H]1Cc1ccc(O)c(O)c1-3"
+  },
+  {
+   "id": "CHEMBL4471669",
+   "role": "candidate",
+   "smiles": "CCCCN1CCN(c2cccc(CC)c2Cl)CC1"
+  },
+  {
+   "id": "CHEMBL2165677",
+   "role": "candidate",
+   "smiles": "CCCCN1CCN(c2cccc(Cl)c2Cl)CC1"
+  },
+  {
+   "id": "CHEMBL2165676",
+   "role": "candidate",
+   "smiles": "CCCN1CCN(c2cccc(Cl)c2Cl)CC1"
+  },
+  {
+   "id": "CHEMBL2165673",
+   "role": "candidate",
+   "smiles": "CN1CCN(c2cccc(Cl)c2Cl)CC1"
+  },
+  {
+   "id": "CHEMBL208018",
+   "role": "candidate",
+   "smiles": "Cc1nn(-c2ccccc2)cc1CN1CCN(c2ccccc2)CC1"
+  },
+  {
+   "id": "CHEMBL1257382",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4CCC5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257614",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4CCCC5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257492",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4CCO5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257493",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4COC5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257857",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4COCC5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257735",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4OCCC5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257262",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCN3CCN(c4cccc5c4CCC5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257613",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCN3CCN(c4cccc5c4CCCC5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257383",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCN3CCN(c4cccc5c4CCO5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL1257734",
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCN3CCN(c4cccc5c4OCCC5)CC3)cc21"
+  },
+  {
+   "id": "CHEMBL476394",
+   "role": "candidate",
+   "smiles": "O=C1c2ccccc2CCCN1CCCCN1CCN(c2cccc(Cl)c2Cl)CC1"
+  },
+  {
+   "id": "CHEMBL477646",
+   "role": "candidate",
+   "smiles": "O=C1c2ccccc2CCN1CCCCN1CCN(c2cccc(Cl)c2Cl)CC1"
+  },
+  {
+   "id": "CHEMBL514382",
+   "role": "candidate",
+   "smiles": "O=C1c2ccccc2CCN1CCCCN1CCN(c2ccccc2Cl)CC1"
+  },
+  {
+   "id": "CHEMBL2165675",
+   "role": "candidate",
+   "smiles": "OCCN1CCN(c2cccc(Cl)c2Cl)CC1"
+  },
+  {
+   "id": "CHEMBL301265",
+   "name": "pramipexole",
+   "role": "positive",
+   "smiles": "CCCN[C@H]1CCc2nc(N)sc2C1"
+  },
+  {
+   "id": "CHEMBL589",
+   "name": "ropinirole",
+   "role": "positive",
+   "smiles": "CCCN(CCC)CCc1cccc2c1CC(=O)N2"
+  },
+  {
+   "id": "CHEMBL24",
+   "name": "atenolol",
+   "role": "negative",
+   "smiles": "CC(C)NCC(O)COc1ccc(CC(N)=O)cc1"
+  },
+  {
+   "id": "CHEMBL953",
+   "name": "entacapone",
+   "role": "negative",
+   "smiles": "CCN(CC)C(=O)/C(C#N)=C/c1cc(O)c(O)c([N+](=O)[O-])c1"
+  },
+  {
+   "id": "CHEMBL1009",
+   "name": "levodopa",
+   "role": "descriptive",
+   "smiles": "N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O"
+  },
+  {
+   "id": "CHEMBL1200748",
+   "name": "carbidopa",
+   "role": "descriptive",
+   "smiles": "C[C@@](Cc1ccc(O)c(O)c1)(NN)C(=O)O.O"
+  }
+ ]
+}
