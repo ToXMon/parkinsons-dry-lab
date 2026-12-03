@@ -23,12 +23,17 @@
     "studies/06-voice-classifier/receipts.md": "965540eae3da6364398f2d418230d8ea7d677472516be0228bf4895ed8ca2861",
     "studies/06-voice-classifier/results.json": "487a73923c74c7ddd835bfe34c6113b49c596a4a5d03872b578944740998ccb3",
     "studies/06-voice-classifier/voice_study.py": "e15d2af5890e0accecf0bf90e6e644b81ea50ebd549f50a474c2e61841bafa63",
-    "studies/07-cellgemma-drd2-rerank/akash/deploy-filled.yaml": "d6634298b4923fc6006838bb5b1170e3040c703ac6b2834de4e9d9d15af11ea4",
     "studies/07-cellgemma-drd2-rerank/akash/deploy.yaml": "17e89a076805c36b994d78f9ac3b1d59db2cc4cc46a3db70178fdbbfd3f98caa",
+    "studies/07-cellgemma-drd2-rerank/akash/lease-status-final.json": "a8e6959302e1d413bb7eb79c3c0609a6200d037180e4230a8f4f36fa31d33ceb",
+    "studies/07-cellgemma-drd2-rerank/akash/nvidia-smi.txt": "50efc06a168e8a51f71600081e4e70c46a31b68573dd7d0fe7b8c3d62aab92f5",
+    "studies/07-cellgemma-drd2-rerank/akash/receipts.json": "f594232df929f0206a0f18500bb28402d5cfdb75d0d95a28e21470aa0f8fbfb2",
+    "studies/07-cellgemma-drd2-rerank/akash/results.json": "0ad652aceb6f370079dd2128e6444c04292231d1feb08000e7aafc4f0013a3cb",
+    "studies/07-cellgemma-drd2-rerank/akash/run.log": "b94b0091dc3c63a44e9e9a8ff7aacb70469062211c8e2d327b1d4a4683de2e9c",
     "studies/07-cellgemma-drd2-rerank/cellgemma_rerank.py": "50068d0c9c39a11a369cae668ea8587c715ba7eabe4cd1d3c55d34436b1899c2",
+    "studies/07-cellgemma-drd2-rerank/lock2.json": "6282f4f50db2c4206fcec13c5e928119cafe5ec4b67eab57368cab603d33bafa",
     "studies/07-cellgemma-drd2-rerank/lock2.json.template": "cabfff2ba6ea252dbdb999f93c6436f2318c9014eaa6a3de19c5dc8dd0f5a4e4",
     "studies/07-cellgemma-drd2-rerank/locked-inputs.json": "62a32fd552aa8e71eb5fa0617a64c9f5880ec30527f93fcfe011f4f3c1d1416a",
-    "studies/07-cellgemma-drd2-rerank/protocol.md": "cf912c8b9e318d105999364ccbccf2bae38d94b375473c6528770ec0fc081562"
+    "studies/07-cellgemma-drd2-rerank/protocol.md": "9363bb71178a89333b50c3d2a22bc72949432eeb82f794639afdc8c278d8578d"
   },
   "purpose": "Publication integrity lock: SHA-256 of every locked study file. Verified by tests/verify_manifests.py and CI.",
   "unlocked_by_design": [
