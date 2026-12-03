@@ -1,0 +1,20 @@
+{
+ "study": "07-cellgemma-drd2-rerank",
+ "model": "google/cellgemma-e4b",
+ "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+ "locked_inputs_sha256": "62a32fd552aa8e71eb5fa0617a64c9f5880ec30527f93fcfe011f4f3c1d1416a",
+ "lock2_sha256": "6282f4f50db2c4206fcec13c5e928119cafe5ec4b67eab57368cab603d33bafa",
+ "decoding": "greedy, one pass (protocol-locked; card suggests t=0.7 sampling)",
+ "concentration_uM": 1,
+ "wall_time_s": 11945.8,
+ "lease": {
+  "AKASH_DSEQ": "29785845",
+  "AKASH_PROVIDER": "akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm",
+  "HOSTNAME": null
+ },
+ "gate": {
+  "positive_in_top_half": 1,
+  "of": 3,
+  "passed": false
+ }
+}

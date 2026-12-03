@@ -1,0 +1,27 @@
+{
+  "services": {
+    "cellgemma": {
+      "name": "cellgemma",
+      "available": 1,
+      "total": 1,
+      "uris": null,
+      "observed_generation": 1,
+      "replicas": 1,
+      "updated_replicas": 1,
+      "ready_replicas": 1,
+      "available_replicas": 1
+    }
+  },
+  "forwarded_ports": {
+    "cellgemma": [
+      {
+        "host": "provider.zencloud.eu",
+        "port": 22,
+        "externalPort": 30884,
+        "proto": "TCP",
+        "name": "cellgemma"
+      }
+    ]
+  },
+  "ips": null
+}

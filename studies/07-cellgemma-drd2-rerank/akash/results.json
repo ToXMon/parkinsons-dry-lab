@@ -1,0 +1,480 @@
+{
+ "gate": {
+  "positive_in_top_half": 1,
+  "of": 3,
+  "passed": false
+ },
+ "ranking": [
+  {
+   "id": "CHEMBL2165673",
+   "name": null,
+   "role": "candidate",
+   "smiles": "CN1CCN(c2cccc(Cl)c2Cl)CC1",
+   "n_up": 1025,
+   "n_down": 33,
+   "panel_hits_up": [
+    [
+     "DDC",
+     248
+    ],
+    [
+     "DDC",
+     611
+    ],
+    [
+     "KCNJ6",
+     773
+    ],
+    [
+     "GNAL",
+     791
+    ],
+    [
+     "KCNJ6",
+     901
+    ]
+   ],
+   "panel_hits_down": [],
+   "score": 0.185822,
+   "output_sha256": "0e283d86bce5d0be84b1975ab3b238f5316fdbec218ecdde43f5e2bc11cb57dc"
+  },
+  {
+   "id": "CHEMBL4471669",
+   "name": null,
+   "role": "candidate",
+   "smiles": "CCCCN1CCN(c2cccc(CC)c2Cl)CC1",
+   "n_up": 881,
+   "n_down": 137,
+   "panel_hits_up": [
+    [
+     "DDC",
+     47
+    ],
+    [
+     "DDC",
+     432
+    ]
+   ],
+   "panel_hits_down": [],
+   "score": 0.152947,
+   "output_sha256": "3a836d0ff7be55f92a73a075009e2a3b7860eeb20261e06230ea766b0582a2e5"
+  },
+  {
+   "id": "CHEMBL477646",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1c2ccccc2CCN1CCCCN1CCN(c2cccc(Cl)c2Cl)CC1",
+   "n_up": 854,
+   "n_down": 39,
+   "panel_hits_up": [
+    [
+     "DDC",
+     302
+    ],
+    [
+     "SLC18A2",
+     606
+    ],
+    [
+     "DDC",
+     677
+    ]
+   ],
+   "panel_hits_down": [],
+   "score": 0.122508,
+   "output_sha256": "681bb2576d787b483caa03e9bbeee70bad5397aa68d29b3a38b26fc08974f6e5"
+  },
+  {
+   "id": "CHEMBL2165677",
+   "name": null,
+   "role": "candidate",
+   "smiles": "CCCCN1CCN(c2cccc(Cl)c2Cl)CC1",
+   "n_up": 1452,
+   "n_down": 493,
+   "panel_hits_up": [
+    [
+     "DDC",
+     273
+    ]
+   ],
+   "panel_hits_down": [],
+   "score": 0.085964,
+   "output_sha256": "8198dfdb4821b97e0b79f0688aa81896cbc0103dc80d569a2f18bb31c7f502d9"
+  },
+  {
+   "id": "CHEMBL953",
+   "name": "entacapone",
+   "role": "negative",
+   "smiles": "CCN(CC)C(=O)/C(C#N)=C/c1cc(O)c(O)c([N+](=O)[O-])c1",
+   "n_up": 1491,
+   "n_down": 138,
+   "panel_hits_up": [
+    [
+     "DRD2",
+     513
+    ]
+   ],
+   "panel_hits_down": [],
+   "score": 0.068508,
+   "output_sha256": "33098691da0ea0228aea2b044a3666bd1eff33f0be32ed43d36a3813af358802"
+  },
+  {
+   "id": "CHEMBL2165675",
+   "name": null,
+   "role": "candidate",
+   "smiles": "OCCN1CCN(c2cccc(Cl)c2Cl)CC1",
+   "n_up": 1013,
+   "n_down": 49,
+   "panel_hits_up": [
+    [
+     "DDC",
+     663
+    ],
+    [
+     "GNAL",
+     899
+    ],
+    [
+     "SLC18A2",
+     996
+    ]
+   ],
+   "panel_hits_down": [],
+   "score": 0.059134,
+   "output_sha256": "993f4949f5f64d7f87a61fef282a0ee20cbf42a36662b1352490c6080058a82d"
+  },
+  {
+   "id": "CHEMBL53",
+   "name": "apomorphine",
+   "role": "positive",
+   "smiles": "CN1CCc2cccc3c2[C@H]1Cc1ccc(O)c(O)c1-3",
+   "n_up": 3341,
+   "n_down": 751,
+   "panel_hits_up": [
+    [
+     "GNAL",
+     2806
+    ]
+   ],
+   "panel_hits_down": [],
+   "score": 0.031427,
+   "output_sha256": "4af3746a397e15dfc29743bc7a885a5f802476f910af790eb2237501cecce7cc"
+  },
+  {
+   "id": "CHEMBL208018",
+   "name": null,
+   "role": "candidate",
+   "smiles": "Cc1nn(-c2ccccc2)cc1CN1CCN(c2ccccc2)CC1",
+   "n_up": 1707,
+   "n_down": 471,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "8ba8465e40cbb5d8abcd1e3569b627c89fefbc76c0c9ec45669082362150b1e0"
+  },
+  {
+   "id": "CHEMBL1257382",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4CCC5)CC3)cc21",
+   "n_up": 106,
+   "n_down": 89,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "bcd0b54ed0f432aab2a760920a3b9c07ea0814fb88068aac4991dff624472917"
+  },
+  {
+   "id": "CHEMBL1257614",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4CCCC5)CC3)cc21",
+   "n_up": 119,
+   "n_down": 90,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "40659b72b6e9f044e4004589ae5154aea79b55d8b84cc8229f936155f18f0456"
+  },
+  {
+   "id": "CHEMBL1257857",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4COCC5)CC3)cc21",
+   "n_up": 101,
+   "n_down": 85,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "a23df0bff5b74315491a2cae9680972f1f9006dcb7759a4d6d9669987ddbf512"
+  },
+  {
+   "id": "CHEMBL1257262",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCN3CCN(c4cccc5c4CCC5)CC3)cc21",
+   "n_up": 112,
+   "n_down": 76,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "5fb2b5fd6046168a6a902e63ca88a7f96bd360720289a2462675fbd450a8670b"
+  },
+  {
+   "id": "CHEMBL1257613",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCN3CCN(c4cccc5c4CCCC5)CC3)cc21",
+   "n_up": 103,
+   "n_down": 59,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "6bfcfdf711fd83f0a9f366843486d593e34e2f30fe8c782d79b7cf589e2d15be"
+  },
+  {
+   "id": "CHEMBL1257383",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCN3CCN(c4cccc5c4CCO5)CC3)cc21",
+   "n_up": 114,
+   "n_down": 91,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "e4ac243e480c092e9319829a304c457952413bc50db73c0bf8538d12b83d0389"
+  },
+  {
+   "id": "CHEMBL476394",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1c2ccccc2CCCN1CCCCN1CCN(c2cccc(Cl)c2Cl)CC1",
+   "n_up": 924,
+   "n_down": 39,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "8c1a4ee442e74e0e67da0cf2e887a484277da7d359cb0032a14b4024df03664e"
+  },
+  {
+   "id": "CHEMBL514382",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1c2ccccc2CCN1CCCCN1CCN(c2ccccc2Cl)CC1",
+   "n_up": 789,
+   "n_down": 106,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "d5d773937f3a8e57d2d69d03625b50df16e87e0b9e18ec00385e89101505c221"
+  },
+  {
+   "id": "CHEMBL24",
+   "name": "atenolol",
+   "role": "negative",
+   "smiles": "CC(C)NCC(O)COc1ccc(CC(N)=O)cc1",
+   "n_up": 206,
+   "n_down": 90,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "ccee55f323443a3a78cd6edb8e2d5d6b69f52d5a19e925c32ff2fa60302cd40c"
+  },
+  {
+   "id": "CHEMBL589",
+   "name": "ropinirole",
+   "role": "positive",
+   "smiles": "CCCN(CCC)CCc1cccc2c1CC(=O)N2",
+   "n_up": 747,
+   "n_down": 293,
+   "panel_hits_up": [
+    [
+     "SLC30A3",
+     574
+    ],
+    [
+     "GNAL",
+     669
+    ]
+   ],
+   "panel_hits_down": [
+    [
+     "KCNJ6",
+     32
+    ]
+   ],
+   "score": -0.016442,
+   "output_sha256": "c89d3ca3959eb1941c2cd3b6b94dac7686d02c35f166aa4a33f17a24aaea222e"
+  },
+  {
+   "id": "CHEMBL301265",
+   "name": "pramipexole",
+   "role": "positive",
+   "smiles": "CCCN[C@H]1CCc2nc(N)sc2C1",
+   "n_up": 1016,
+   "n_down": 360,
+   "panel_hits_up": [
+    [
+     "SLC30A3",
+     1012
+    ]
+   ],
+   "panel_hits_down": [
+    [
+     "KCNJ6",
+     21
+    ]
+   ],
+   "score": -0.07202,
+   "output_sha256": "afcbc3cf72ce3000097574cf03cc23e2ba4d86b556fe91a96a31301f22658711"
+  },
+  {
+   "id": "CHEMBL1257734",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCN3CCN(c4cccc5c4OCCC5)CC3)cc21",
+   "n_up": 984,
+   "n_down": 213,
+   "panel_hits_up": [],
+   "panel_hits_down": [
+    [
+     "DDC",
+     137
+    ]
+   ],
+   "score": -0.088555,
+   "output_sha256": "736dc9f569fdd3830964687820939b52a400d3545452f18922787350852ea3c4"
+  },
+  {
+   "id": "CHEMBL1257492",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4CCO5)CC3)cc21",
+   "n_up": 676,
+   "n_down": 639,
+   "panel_hits_up": [],
+   "panel_hits_down": [
+    [
+     "DDC",
+     154
+    ],
+    [
+     "DDC",
+     420
+    ]
+   ],
+   "score": -0.15635,
+   "output_sha256": "4ad954112151ccc708c45afbdbf859b109ac3acd1141e02ef9f838f6f2186d95"
+  },
+  {
+   "id": "CHEMBL2165676",
+   "name": null,
+   "role": "candidate",
+   "smiles": "CCCN1CCN(c2cccc(Cl)c2Cl)CC1",
+   "n_up": 631,
+   "n_down": 541,
+   "panel_hits_up": [],
+   "panel_hits_down": [
+    [
+     "KCNJ6",
+     73
+    ],
+    [
+     "ADCY5",
+     113
+    ]
+   ],
+   "score": -0.18413,
+   "output_sha256": "2d25cdb0ff326e1ebe9852624b7d4ed0be4ce73162218de5f1385a4b4329f9af"
+  },
+  {
+   "id": "CHEMBL1257735",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4OCCC5)CC3)cc21",
+   "n_up": 687,
+   "n_down": 662,
+   "panel_hits_up": [],
+   "panel_hits_down": [
+    [
+     "DDC",
+     157
+    ],
+    [
+     "DDC",
+     393
+    ],
+    [
+     "DDC",
+     585
+    ]
+   ],
+   "score": -0.215864,
+   "output_sha256": "e41946e8051c4044e8dec570f2c98c617d9d51981a5ed2d47f7b332b2c131a6a"
+  },
+  {
+   "id": "CHEMBL1257493",
+   "name": null,
+   "role": "candidate",
+   "smiles": "O=C1NCc2ccc(OCCCCN3CCN(c4cccc5c4COC5)CC3)cc21",
+   "n_up": 679,
+   "n_down": 630,
+   "panel_hits_up": [],
+   "panel_hits_down": [
+    [
+     "KCNJ6",
+     96
+    ],
+    [
+     "DDC",
+     158
+    ],
+    [
+     "DDC",
+     306
+    ],
+    [
+     "DDC",
+     406
+    ],
+    [
+     "DDC",
+     554
+    ]
+   ],
+   "score": -0.383881,
+   "output_sha256": "74fb321748a48e7501e0486316018188c73eda37597316ea0688e7c2c2de82c6"
+  }
+ ],
+ "descriptive": [
+  {
+   "id": "CHEMBL1009",
+   "name": "levodopa",
+   "role": "descriptive",
+   "smiles": "N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O",
+   "n_up": 131,
+   "n_down": 27,
+   "panel_hits_up": [],
+   "panel_hits_down": [],
+   "score": 0.0,
+   "output_sha256": "cf13653d6fdf1a88003914fde39b08ad867a08a5baa610c4ff5b439a461acb2a"
+  },
+  {
+   "id": "CHEMBL1200748",
+   "name": "carbidopa",
+   "role": "descriptive",
+   "smiles": "C[C@@](Cc1ccc(O)c(O)c1)(NN)C(=O)O.O",
+   "n_up": 651,
+   "n_down": 613,
+   "panel_hits_up": [
+    [
+     "DDC",
+     310
+    ]
+   ],
+   "panel_hits_down": [],
+   "score": 0.075475,
+   "output_sha256": "b8113a316a6be06be78b89d575786a9c1520cf13a3a60b334d2a100ba1d1b0cd"
+  }
+ ]
+}
