@@ -85,3 +85,28 @@ CHEMBL476394, CHEMBL477646, CHEMBL514382, CHEMBL2165675
 
 Colab free tier: $0. Qualia fallback: ~1-2 credits estimated for a 26-compound
 pass on an L4.
+
+## LOCK-2 (filled 2026-12-02, before any CellGemma output was viewed)
+
+- **decoder_dataset: `tahoe`.** Rationale: the baseline is single-nucleus
+  pseudobulk, so the bulk L1000 decoder is ruled out (the card states decoders
+  do not transfer across bulk vs single-cell normalization). Of the remaining
+  single-cell small-molecule decoders (tahoe, emeraldbay, sciplex), Tahoe-100M
+  has the broadest cell-line and dosage coverage and the strongest benchmark
+  deltas on the card. No neuronal decoder exists; that gap is a preregistered
+  limitation of this study.
+- **baseline:** human substantia nigra pars compacta dopaminergic-neuron
+  reference, 16,437 nuclei from normal donors (Kamath et al. 2022, Nature
+  Neuroscience, DOI 10.1038/s41593-022-01061-1; GEO GSE178265), pulled via
+  CELLxGENE Census release 2025-11-08, dataset
+  92161459-9103-4379-ae34-73a38eee1d1d ("Human Nurr-Positive Nuclei 10x
+  scRNA-seq", collection b0f0b447-ac37-45b0-b1bf-5c0b7d871120). Processing
+  follows the model card: pseudobulk raw counts, subset to 17,391
+  protein-coding genes (HGNC), library-size normalize to 1e4, log1p.
+  File inside the lease: /workspace/baseline.json, sha256
+  52b6ed48b3ac0473e09b954bbde857f62c5b907fe150f92e14f26162eeced892.
+- **gene_panel:** DRD2, DRD3, SLC6A3, SLC18A2, TH, DDC, SLC30A3, KCNJ6, GNAL,
+  ADCY5 (DRD2 pathway + synaptic dopamine homeostasis; all 10 confirmed
+  present and expressed in the baseline profile).
+- **concentration_uM: 1** (single concentration applied uniformly, standard
+  screening dose, within the training data's dosage range).
