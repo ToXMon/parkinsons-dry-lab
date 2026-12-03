@@ -1,0 +1,28 @@
+{
+  "study": "06-voice-classifier",
+  "data_sha256": "7a966833b930976f936f152f1de5526475d9f9e789bafa3a0cec923e023d62b0",
+  "holdout_sha256": "0eb307afb6dc066eb42fb98449c6a69bef8a09c9850a2577be797e74963ece8d",
+  "n_train": 136,
+  "n_holdout": 59,
+  "class_balance": {
+    "train_pd": 103,
+    "train_healthy": 33,
+    "holdout_pd": 44,
+    "holdout_healthy": 15
+  },
+  "auc_logistic": 0.8984848484848484,
+  "auc_gradient_boosting": 0.9636363636363637,
+  "accuracy_logistic": 0.8135593220338984,
+  "accuracy_gradient_boosting": 0.9322033898305084,
+  "label_shuffle_auc": 0.571969696969697,
+  "decision_rule": "keep gradient boosting only if AUC beats logistic by >= 0.03",
+  "selected_model": "hist_gradient_boosting",
+  "selected_auc": 0.9636363636363637,
+  "verdict": "CONTROLS PASSED; selected hist_gradient_boosting per locked rule",
+  "versions": {
+    "sklearn": "1.7.1",
+    "numpy": "2.1.0",
+    "pandas": "2.3.1"
+  },
+  "wall_seconds": 1.5
+}
